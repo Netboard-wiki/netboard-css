@@ -435,7 +435,7 @@ background-color: color-mix(in srgb,var(--themeColor),black 20%);
     border-color: var(--lightColor);
     padding: 0 5px 0 5px;
     border-radius: 5px;
-    overflow: auto  !important;
+    overflow: auto;
     text-align: center;
     max-width: 200px !important;
     max-height: 100px !important;

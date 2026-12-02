@@ -445,7 +445,6 @@ background-color: color-mix(in srgb,var(--themeColor),black 20%);
 }
 .tip *{
     margin:0 0 0 0;
-    position:relative !important;
 }
 /* 维基点用户信息修复 */
 span.no-user {

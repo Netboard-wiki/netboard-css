@@ -731,3 +731,14 @@ div#discuss-button-hovertip {
 .owindow {
     background: var(--exLighterColor);
 }
+
+/* 内容页 */
+.calm-box {
+  margin: 0.8em 0;
+  padding: 0.7em 1em;
+  border-radius: 6px;
+  background-color: var(--exLightColor) ;
+  border: 1px solid color-mix(var(--themeColor),transparent 80%);
+  border-left: 3px solid var(--themeColor) ;
+  box-shadow: 0px 5px 7px  color-mix(color-mix(var(--themeColor),var(--lighterColor) 80%),transparent 60%);
+}

@@ -737,7 +737,7 @@ div#discuss-button-hovertip {
   margin: 0.8em 0;
   padding: 0.7em 1em;
   border-radius: 6px;
-  background-color: var(--exLightColor) ;
+  background-color: var(--exLighterColor) ;
   border: 1px solid color-mix(var(--themeColor),transparent 80%);
   border-left: 3px solid var(--themeColor) ;
   box-shadow: 0px 5px 7px  color-mix(color-mix(var(--themeColor),var(--lighterColor) 80%),transparent 60%);

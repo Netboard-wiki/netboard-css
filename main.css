@@ -438,6 +438,8 @@ background-color: color-mix(in srgb,var(--themeColor),black 20%);
     overflow: auto;
     text-align: center;
     max-width: 200px !important;
+    min-width: 10px !important;
+    min-height: 10px !important;
     max-height: 100px !important;
 }
 .tip::-webkit-scrollbar{

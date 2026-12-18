@@ -213,16 +213,12 @@ div.buttons input:hover, input.button:hover, button:hover,  a.button:hover, .owi
 100% {}
 }
  
-div#main-content div.nav-computer>div {
-    float: right;
-    width: fit-content ;
-    padding: 0 1em ;
-    margin: 1em 0 1em 1em ;
-    border-left: none ;
-    background-color: var(--lighterColor) ;
-    border-right: solid 3px #BBB ;
-    position: relative ;
-    box-shadow: 0px 0px 5px rgb(0 0 0 / 20%) ;
+.authorBox {
+    width: 15em;
+    padding: 0 1em;
+    margin: 1em 0 1em 1em;
+    border-left: solid #888888 1px;
+    background-color: var(--exLighterColor);
 }
  
 #side-bar {

@@ -727,7 +727,10 @@ div#discuss-button-hovertip {
 .owindow {
     background: var(--exLighterColor);
 }
-
+/* 无边框 */
+.no-margin,.no-margin>*{
+    margin: 0;
+}
 /* 内容页 */
 .calm-box {
   margin: 0.8em 0;
